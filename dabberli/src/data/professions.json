@@ -1,0 +1,12 @@
+[
+  {"id":1,"name_ar":"طبيب","name_en":"Doctor","category":"صحة","tags":["علاج","تشخيص"],"skills":["تشخيص","متابعة"],"sensitive":true},
+  {"id":2,"name_ar":"محامي","name_en":"Lawyer","category":"قانون","tags":["قضايا","استشارات"],"skills":["صياغة","مرافعة"],"sensitive":true},
+  {"id":3,"name_ar":"نجار","name_en":"Carpenter","category":"حِرف","tags":["خشب","أثاث"],"skills":["قص","تصميم"],"sensitive":false},
+  {"id":4,"name_ar":"سبّاك","name_en":"Plumber","category":"حِرف","tags":["مواسير","تصليح"],"skills":["لحام","تركيب"],"sensitive":false},
+  {"id":5,"name_ar":"معلّم كهرباء","name_en":"Electrician","category":"حِرف","tags":["تمديد","صيانة"],"skills":["توصيل","تشخيص"],"sensitive":false},
+  {"id":6,"name_ar":"مبرمج","name_en":"Software Developer","category":"تقنية","tags":["ويب","موبايل"],"skills":["React","Node"],"sensitive":false},
+  {"id":7,"name_ar":"مصمم جرافيك","name_en":"Graphic Designer","category":"تصميم","tags":["هوية","شعارات"],"skills":["Adobe","Illustrator"],"sensitive":false},
+  {"id":8,"name_ar":"مدرّس خصوصي","name_en":"Private Tutor","category":"تعليم","tags":["رياضيات","لغة"],"skills":["شرح","تقويم"],"sensitive":false},
+  {"id":9,"name_ar":"ممرّض","name_en":"Nurse","category":"صحة","tags":["رعاية","تمريض"],"skills":["قياس","حقن"],"sensitive":true},
+  {"id":10,"name_ar":"ميكانيكي","name_en":"Mechanic","category":"حِرف","tags":["سيارات","محركات"],"skills":["فحص","تصليح"],"sensitive":false}
+]
