@@ -1,0 +1,1 @@
+import{u as t,j as s}from"./index-BNMlEhkZ.js";import{G as a}from"./GradientButton-5TjHhJcn.js";function n(){const{id:e}=t();return s.jsxs("div",{className:"space-y-4",children:[s.jsxs("h1",{className:"text-2xl font-bold",children:["تفاصيل الطلب #",e]}),s.jsx("p",{children:"وصف تفصيلي للطلب ومتطلباته ووقت التسليم."}),s.jsx(a,{children:"تقديم عرض"})]})}export{n as default};

@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name_ar": "طبيب", "name_en": "Doctor", "category": "صحة", "tags": ["مستشفى", "علاج"], "skills": ["تشخيص", "إسعاف"], "sensitive": true },
+  { "id": 2, "name_ar": "ممرض", "name_en": "Nurse", "category": "صحة", "tags": ["رعاية"], "skills": ["حقن", "مراقبة"], "sensitive": true },
+  { "id": 3, "name_ar": "مهندس كهرباء", "name_en": "Electrical Engineer", "category": "هندسة", "tags": ["طاقة", "شبكات"], "skills": ["دوائر", "صيانة"], "sensitive": false },
+  { "id": 4, "name_ar": "كهربائي", "name_en": "Electrician", "category": "حرف", "tags": ["أسلاك", "منزل"], "skills": ["تمديد", "تركيب"], "sensitive": false },
+  { "id": 5, "name_ar": "نجار", "name_en": "Carpenter", "category": "حرف", "tags": ["أثاث"], "skills": ["قص", "تركيب"], "sensitive": false },
+  { "id": 6, "name_ar": "حداد", "name_en": "Blacksmith", "category": "حرف", "tags": ["حديد"], "skills": ["لحام"], "sensitive": false },
+  { "id": 7, "name_ar": "مطور ويب", "name_en": "Web Developer", "category": "تقنية", "tags": ["Front-end", "Back-end"], "skills": ["React", "Node"], "sensitive": false },
+  { "id": 8, "name_ar": "مصمم جرافيك", "name_en": "Graphic Designer", "category": "تصميم", "tags": ["شعارات", "هوية"], "skills": ["Photoshop", "Illustrator"], "sensitive": false },
+  { "id": 9, "name_ar": "سائق", "name_en": "Driver", "category": "نقل", "tags": ["سيارة"], "skills": ["قيادة"], "sensitive": false },
+  { "id": 10, "name_ar": "مدرس", "name_en": "Teacher", "category": "تعليم", "tags": ["مدرسة"], "skills": ["شرح", "تقييم"], "sensitive": false }
+]

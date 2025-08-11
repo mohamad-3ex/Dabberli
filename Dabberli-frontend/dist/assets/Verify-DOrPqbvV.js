@@ -1,0 +1,1 @@
+import{j as s}from"./index-BNMlEhkZ.js";function r(){return s.jsxs("div",{className:"space-y-3",children:[s.jsx("h1",{className:"text-2xl font-bold",children:"التحقق"}),s.jsx("p",{children:"هذه الصفحة مخصّصة لعرض حالة التحقق من الوثائق للمهن الحساسة."})]})}export{r as default};
