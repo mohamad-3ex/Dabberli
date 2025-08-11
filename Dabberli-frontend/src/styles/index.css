@@ -1,0 +1,32 @@
+/* Added based on conversation requirement */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-from: #7DD3FC;
+  --primary-to: #0EA5A8;
+  --accent-from: #FFB347;
+  --accent-to: #FF7A59;
+  --emerald-from: #A7F3D0;
+  --emerald-to: #059669;
+  --card-bg: rgba(255,255,255,0.85);
+}
+
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+body {
+  @apply bg-gradient-to-br from-primary-from to-primary-to min-h-screen text-gray-800 antialiased;
+}
+
+.card {
+  @apply bg-[var(--card-bg)] p-4 rounded-2xl shadow-md transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg;
+}
+
+.btn-primary {
+  @apply rounded-2xl shadow-md text-white px-5 py-2 font-semibold bg-gradient-to-r from-primary-from to-primary-to hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-cyan-300;
+}

@@ -1,0 +1,1 @@
+import{j as s,L as e}from"./index-BNMlEhkZ.js";function a(){return s.jsxs("div",{className:"text-center",children:[s.jsx("h1",{className:"mb-2 text-3xl font-bold",children:"404"}),s.jsx("p",{className:"mb-4",children:"الصفحة غير موجودة"}),s.jsx(e,{to:"/",className:"btn-primary",children:"عودة للصفحة الرئيسية"})]})}export{a as default};
